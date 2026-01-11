@@ -1,0 +1,155 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  background: #4CAF50;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  min-height: calc(100vh - 100px); /* Kurangi tinggi header + footer */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #333;
+  color: white;
+  padding: 20px 0;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: block;
+  transition: background 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background: #575757;
+  border-radius: 5px;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+/* Footer */
+.footer {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+/* Table */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.data-table thead {
+  background: #4CAF50;
+  color: white;
+}
+
+.data-table th, 
+.data-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.data-table tr:hover {
+  background: #f1f1f1;
+}
+
+/* Button */
+.btn {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.btn.edit {
+  background: #2196F3;
+  color: white;
+}
+
+.btn.delete {
+  background: #f44336;
+  color: white;
+}
+/* Form */
+.form-box {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+
+.form-box label {
+  margin: 8px 0 5px;
+  font-weight: bold;
+}
+
+.form-box input, 
+.form-box textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-box button {
+  margin-top: 15px;
+}
+
+/* Button tambahan */
+.btn.add {
+  background: #4CAF50;
+  color: white;
+}
+
+.btn.edit {
+  background: #2196F3;
+  color: white;
+}
+
+.btn.delete {
+  background: #f44336;
+  color: white;
+}
